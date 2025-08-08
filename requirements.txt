@@ -1,0 +1,65 @@
+# FastAPI and web framework dependencies
+fastapi
+uvicorn[standard]
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Google Cloud dependencies
+google-cloud-firestore
+google-cloud-storage
+google-cloud-documentai
+google-cloud-aiplatform
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+
+# Email processing dependencies
+email-validator
+
+# Data processing and ML dependencies
+pandas
+numpy
+scikit-learn
+Pillow
+PyPDF2
+
+# Database and caching
+redis
+python-decouple
+
+# HTTP and API dependencies
+httpx
+requests
+aiofiles
+
+# Logging and monitoring
+structlog
+python-json-logger
+
+# Development and testing dependencies (optional)
+pytest
+pytest-asyncio
+black
+flake8
+mypy
+
+# Security and authentication
+cryptography
+bcrypt
+
+# Date and time handling
+python-dateutil
+pytz
+
+# Configuration management
+pydantic
+pydantic-settings
+
+# Background task processing (optional)
+celery
+flower
+
+# File format support
+openpyxl
+python-docx

@@ -1,0 +1,7 @@
+# Absolute minimum requirements to run the KYC Agent
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+requests
+email-validator

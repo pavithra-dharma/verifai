@@ -1,0 +1,38 @@
+# Core FastAPI dependencies
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Google Cloud essentials
+google-cloud-firestore
+google-cloud-storage
+google-cloud-documentai
+google-cloud-aiplatform
+google-auth
+
+# Email processing
+email-validator
+
+# Data processing basics
+pandas
+numpy
+Pillow
+
+# HTTP client
+requests
+httpx
+aiofiles
+
+# Logging
+structlog
+
+# Security
+cryptography
+passlib[bcrypt]
+
+# Configuration
+pydantic
+pydantic-settings
+
+# Date handling
+python-dateutil
